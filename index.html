@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Sayfa başlığını buraya yazabilirsiniz -->
+    <title>Adınız Soyadınız | Portfolyo</title>
+    <!-- Tailwind CSS'i projeye dahil ediyoruz -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts'tan Inter yazı tipini dahil ediyoruz -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Genel stil ayarları */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a192f; /* Koyu Lacivert Arka Plan */
+        }
+        /* Yazılar için parlama efekti */
+        .text-glow {
+            text-shadow: 0 0 8px rgba(100, 255, 218, 0.5), 0 0 20px rgba(100, 255, 218, 0.3);
+        }
+        /* Kart elemanları için arka plan rengi */
+        .card-bg {
+            background-color: #112240; /* Daha Açık Lacivert */
+        }
+        /* Ana metin rengi */
+        .text-main {
+            color: #ccd6f6; /* Açık Gri-Mavi */
+        }
+        /* Vurgu rengi */
+        .text-accent {
+            color: #64ffda; /* Açık Nane Yeşili/Turkuaz */
+        }
+        /* Yazı yazma efekti için imleç stili */
+        .typed-cursor {
+            opacity: 1;
+            animation: blink 0.7s infinite;
+        }
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="text-main">
+
+    <!-- Header (Üst Menü) -->
+    <header class="bg-opacity-90 backdrop-blur-md fixed w-full top-0 left-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logonuzu veya baş harflerinizi buraya ekleyebilirsiniz -->
+            <a href="#" class="text-2xl font-bold text-accent text-glow">AS</a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#hero" class="hover:text-accent transition-colors duration-300">Anasayfa</a>
+                <a href="#about" class="hover:text-accent transition-colors duration-300">Hakkımda</a>
+                <a href="#projects" class="hover:text-accent transition-colors duration-300">Projelerim</a>
+                <a href="#contact" class="hover:text-accent transition-colors duration-300">İletişim</a>
+            </div>
+            <!-- Mobil Menü Butonu -->
+            <button id="mobile-menu-button" class="md:hidden text-2xl">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobil Menü -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#hero" class="block py-2 px-4 text-sm hover:bg-gray-700">Anasayfa</a>
+            <a href="#about" class="block py-2 px-4 text-sm hover:bg-gray-700">Hakkımda</a>
+            <a href="#projects" class="block py-2 px-4 text-sm hover:bg-gray-700">Projelerim</a>
+            <a href="#contact" class="block py-2 px-4 text-sm hover:bg-gray-700">İletişim</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 pt-24">
+        <!-- Hero (Karşılama) Bölümü -->
+        <section id="hero" class="min-h-screen flex items-center">
+            <div class="max-w-3xl">
+                <p class="text-accent text-lg mb-4">Merhaba, benim adım</p>
+                <h1 class="text-4xl md:text-7xl font-bold text-gray-200 mb-4">Adınız Soyadınız.</h1>
+                <h2 class="text-4xl md:text-7xl font-bold text-gray-400 mb-8">
+                    <!-- Dinamik yazı efekti buraya gelecek -->
+                    <span id="typing-effect"></span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="text-lg max-w-xl mb-8">
+                    Ben, yaratıcı ve kullanıcı dostu web uygulamaları oluşturan bir yazılım geliştiricisiyim. Şu anda harika dijital deneyimler oluşturmaya odaklanıyorum.
+                </p>
+                <a href="#projects" class="bg-transparent border border-accent text-accent font-bold py-3 px-6 rounded hover:bg-accent hover:bg-opacity-10 transition-all duration-300">
+                    Projelerime Göz Atın
+                </a>
+            </div>
+        </section>
+
+        <!-- About (Hakkımda) Bölümü -->
+        <section id="about" class="py-20">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-accent mr-4 text-2xl">01.</span> Hakkımda
+                <span class="ml-6 h-px w-full bg-gray-700"></span>
+            </h2>
+            <div class="grid md:grid-cols-5 gap-10">
+                <div class="md:col-span-3">
+                    <p class="mb-4">
+                        Merhaba! Benim adım [Adınız] ve dijital dünyada harika şeyler yaratmaktan keyif alıyorum. Yazılıma olan ilgim, [Yıl] yılında basit bir "Merhaba Dünya" programı yazmaya çalıştığımda başladı ve o zamandan beri tutkum haline geldi.
+                    </p>
+                    <p class="mb-4">
+                        Yıllar içinde, çeşitli şirketler ve projeler için çalışma ayrıcalığına sahip oldum. Ana odak noktam, hem estetik hem de işlevsel, ölçeklenebilir ve erişilebilir ürünler geliştirmektir.
+                    </p>
+                    <p class="mb-4">İşte son zamanlarda çalıştığım birkaç teknoloji:</p>
+                    <ul class="grid grid-cols-2 gap-2 list-inside">
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> JavaScript (ES6+)</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> React</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> Node.js</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> TypeScript</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> Tailwind CSS</li>
+                        <li class="flex items-center"><span class="text-accent mr-2">▹</span> Figma</li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2 flex justify-center items-start">
+                    <div class="w-64 h-64 relative group">
+                        <div class="absolute inset-0 bg-accent rounded-md transform transition-transform duration-300 group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                        <img src="https://placehold.co/300x300/112240/ccd6f6?text=Profil" alt="Profil Fotoğrafı" class="absolute inset-0 w-full h-full object-cover rounded-md z-10 transition-transform duration-300 group-hover:-translate-x-2 group-hover:-translate-y-2">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects (Projeler) Bölümü -->
+        <section id="projects" class="py-20">
+            <h2 class="text-3xl font-bold mb-8 flex items-center">
+                <span class="text-accent mr-4 text-2xl">02.</span> Yaptığım Projeler
+                <span class="ml-6 h-px w-full bg-gray-700"></span>
+            </h2>
+            <div class="grid gap-10">
+                <!-- Proje Kartı 1 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center group">
+                    <div class="relative">
+                        <a href="#" class="block">
+                            <img src="https://placehold.co/600x400/112240/64ffda?text=Proje+1" alt="Proje 1" class="rounded-lg w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-blue-900 bg-opacity-70 group-hover:bg-opacity-0 transition-all duration-300 rounded-lg"></div>
+                        </a>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-accent text-sm">Öne Çıkan Proje</p>
+                        <h3 class="text-2xl font-bold mb-4 hover:text-accent transition-colors duration-300"><a href="#">Proje Başlığı 1</a></h3>
+                        <div class="card-bg p-6 rounded-md shadow-lg">
+                            <p>Bu proje, kullanıcıların verileri verimli bir şekilde yönetmesini sağlayan modern bir web uygulamasıdır. Gelişmiş arayüzü ve güçlü arka planıyla öne çıkar.</p>
+                        </div>
+                        <ul class="flex justify-end space-x-4 my-4 text-gray-400">
+                            <li>React</li>
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>MongoDB</li>
+                        </ul>
+                        <div class="flex justify-end space-x-4">
+                            <a href="#" aria-label="GitHub Link" class="hover:text-accent transition-colors duration-300">
+                                <!-- GitHub İkonu -->
+                                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>GitHub</title><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                            <a href="#" aria-label="External Link" class="hover:text-accent transition-colors duration-300">
+                                <!-- Harici Link İkonu -->
+                                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>External Link</title><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Proje Kartı 2 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center group">
+                     <div class="md:order-2">
+                         <div class="relative">
+                            <a href="#" class="block">
+                                <img src="https://placehold.co/600x400/112240/64ffda?text=Proje+2" alt="Proje 2" class="rounded-lg w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-blue-900 bg-opacity-70 group-hover:bg-opacity-0 transition-all duration-300 rounded-lg"></div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="text-left md:order-1">
+                        <p class="text-accent text-sm">Öne Çıkan Proje</p>
+                        <h3 class="text-2xl font-bold mb-4 hover:text-accent transition-colors duration-300"><a href="#">Proje Başlığı 2</a></h3>
+                        <div class="card-bg p-6 rounded-md shadow-lg">
+                            <p>Kullanıcıların etkileşimli bir harita üzerinde konumları keşfetmelerini ve kaydetmelerini sağlayan coğrafi bir bilgi sistemi uygulaması.</p>
+                        </div>
+                        <ul class="flex justify-start space-x-4 my-4 text-gray-400">
+                            <li>Vue.js</li>
+                            <li>Leaflet.js</li>
+                            <li>Firebase</li>
+                        </ul>
+                        <div class="flex justify-start space-x-4">
+                            <a href="#" aria-label="GitHub Link" class="hover:text-accent transition-colors duration-300">
+                                <!-- GitHub İkonu -->
+                                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>GitHub</title><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                            <a href="#" aria-label="External Link" class="hover:text-accent transition-colors duration-300">
+                                <!-- Harici Link İkonu -->
+                                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>External Link</title><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact (İletişim) Bölümü -->
+        <section id="contact" class="py-20 text-center max-w-xl mx-auto">
+            <h2 class="text-accent text-lg mb-2">03. Sıradaki Ne?</h2>
+            <h3 class="text-5xl font-bold mb-4">İletişime Geçin</h3>
+            <p class="mb-8">
+                Şu anda yeni fırsatlar arıyorum ve gelen kutum her zaman açık. Bir sorunuz olsun ya da sadece merhaba demek isteyin, elimden geldiğince size geri döneceğim!
+            </p>
+            <a href="mailto:ornek@email.com" class="bg-transparent border border-accent text-accent font-bold py-4 px-8 rounded hover:bg-accent hover:bg-opacity-10 transition-all duration-300">
+                Merhaba De!
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer (Alt Bilgi) -->
+    <footer class="text-center py-6 text-gray-500 text-sm">
+        <div>Tasarım ve Kodlama: Adınız Soyadınız</div>
+        <div class="flex justify-center space-x-4 mt-4">
+            <a href="#" aria-label="GitHub" class="hover:text-accent transition-colors duration-300">
+                 <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>GitHub</title><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="hover:text-accent transition-colors duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>LinkedIn</title><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="hover:text-accent transition-colors duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><title>Twitter</title><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        // Mobil menü açma/kapama
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Yazı yazma efekti
+        const typingEffectElement = document.getElementById('typing-effect');
+        const phrases = [
+            "Web siteleri yaparım.",
+            "Fikirleri gerçeğe dönüştürürüm.",
+            "Ben bir Full-Stack Geliştiriciyim."
+        ];
+        let phraseIndex = 0;
+        let letterIndex = 0;
+        let currentPhrase = "";
+        let isDeleting = false;
+
+        function type() {
+            const currentTargetPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                // Silme modunda
+                currentPhrase = currentTargetPhrase.substring(0, letterIndex - 1);
+                letterIndex--;
+            } else {
+                // Yazma modunda
+                currentPhrase = currentTargetPhrase.substring(0, letterIndex + 1);
+                letterIndex++;
+            }
+            
+            typingEffectElement.textContent = currentPhrase;
+            
+            let typeSpeed = 150;
+            if (isDeleting) {
+                typeSpeed /= 2;
+            }
+            
+            if (!isDeleting && letterIndex === currentTargetPhrase.length) {
+                // Kelime bittiğinde bekle
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && letterIndex === 0) {
+                // Silme bittiğinde yeni kelimeye geç
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+
+        // Sayfa yüklendiğinde efekti başlat
+        document.addEventListener('DOMContentLoaded', function() {
+            if (phrases.length) {
+                setTimeout(type, 1000); // Başlangıç gecikmesi
+            }
+        });
+
+        // Scroll (kaydırma) sırasında header'ın stilini değiştirme
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'bg-slate-900');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-2', 'bg-slate-900');
+                header.classList.add('py-4');
+            }
+        });
+    </script>
+</body>
+</html>
